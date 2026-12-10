@@ -18,7 +18,7 @@
 <tr>
 <td width="25%" align="center">
 
-### 🧑‍💻 Languages
+### Languages
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" />
@@ -30,7 +30,7 @@
 </td>
 <td width="25%" align="center">
 
-### 🎨 Frontend
+### Frontend
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" />
@@ -42,7 +42,7 @@
 </td>
 <td width="25%" align="center">
 
-### ⚙️ Backend
+### Backend
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="36" />
@@ -53,7 +53,7 @@
 </td>
 <td width="25%" align="center">
 
-### 🗄️ Databases
+### Databases
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" />
@@ -68,7 +68,7 @@
 <tr>
 <td width="25%" align="center">
 
-### 🤖 AI & Data
+### AI & Data Science
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="36" />
@@ -80,7 +80,7 @@
 </td>
 <td width="25%" align="center">
 
-### 🚀 DevOps
+### DevOps
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="36" />
@@ -102,7 +102,7 @@
 </td>
 <td width="25%" align="center">
 
-### 🎨 Design & Hardware
+### Design & Hardware
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" height="36" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="36" />
