@@ -144,8 +144,7 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaniska1&theme=gotham&hide_border=true&area=true" />
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Kaniska1&theme=gotham" />
   <br><br>
   <img width="53%" src="https://github-stats-extended.vercel.app/api?username=Kaniska1&rank_icon=github&show_icons=true&include_all_commits=true&theme=gotham&hide_border=false"/>
   <img width="40.3%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kaniska1&layout=compact&theme=gotham&hide_border=false" />
